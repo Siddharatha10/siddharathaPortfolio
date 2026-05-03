@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siddhartha Raj | Frontend Developer & UI/UX Designer</title>
+  <meta name="description" content="Portfolio of Siddhartha Raj - Frontend Developer & UI/UX Designer specializing in React.js, Tailwind CSS, and modern web experiences." />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  
+  <link rel="stylesheet" href="pstyle.css" />
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <div class="loader-circle"></div>
+      <p>SR</p>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">Siddharatha<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+          <i class="fas fa-moon"></i>
+        </button>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="container hero-container">
+      <div class="hero-content" data-aos="fade-right">
+        <p class="hero-greeting">👋 Hello, I'm</p>
+        <h1 class="hero-name">Siddharatha Raj</h1>
+        <h2 class="hero-title">
+          <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+        </h2>
+        <p class="hero-desc">
+          Passionate about crafting beautiful, intuitive digital experiences. 
+          Currently pursuing M.Tech at Thapar Institute, blending design thinking with code.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">
+            <i class="fas fa-rocket"></i> View My Work
+          </a>
+          <a href="assets/resume.pdf" download class="btn btn-outline">
+            <i class="fas fa-download"></i> Download CV
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="mailto:kumarsidd10@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-image" data-aos="fade-left">
+        <div class="image-wrapper">
+          <div class="blob"></div>
+          <img src="assets/sidd.jpeg" alt="Siddhartha Raj" onerror="this.src='https://ui-avatars.com/api/?name=Siddhartha+Raj&size=400&background=6366f1&color=fff&bold=true'">
+          <div class="floating-badge badge-1"><i class="fab fa-react"></i></div>
+          <div class="floating-badge badge-2"><i class="fab fa-figma"></i></div>
+          <div class="floating-badge badge-3"><i class="fab fa-js"></i></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-tag">About Me</p>
+        <h2 class="section-title">Get to know me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text" data-aos="fade-right">
+          <h3>Frontend Developer & UI/UX Designer</h3>
+          <p>
+            I'm Siddhartha Raj, currently pursuing my <strong>Master of Technology in Computer Science</strong> 
+            at Thapar Institute of Engineering and Technology, Patiala. With a strong foundation in 
+            Information Technology from <strong>NEHU, Shillong</strong> (CGPA: 8.22), I bring together 
+            the best of design and development.
+          </p>
+          <p>
+            My journey spans from designing intuitive UI screens for fantasy cricket apps at <strong>Vizon</strong>, 
+            to building production-ready interfaces for <strong>DailyLiv India</strong>'s Digi Milk app. 
+            I believe great products start with great user experiences.
+          </p>
+          <div class="about-stats">
+            <div class="stat-box">
+              <h4>2+</h4>
+              <p>Internships</p>
+            </div>
+            <div class="stat-box">
+              <h4>6+</h4>
+              <p>Certifications</p>
+            </div>
+            <div class="stat-box">
+              <h4>10+</h4>
+              <p>Projects</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-info" data-aos="fade-left">
+          <h3>Education Timeline</h3>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2025 - 2027</span>
+                <h4>M.Tech in Computer Science</h4>
+                <p>Thapar Institute of Engineering and Technology, Patiala</p>
+                <small>Current CGPA: 8.00</small>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Aug 2020 - July 2024</span>
+                <h4>B.Tech in Information Technology</h4>
+                <p>North-Eastern Hill University, Shillong</p>
+                <small>CGPA: 8.22</small>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-content">
+                <span class="timeline-date">April 2020</span>
+                <h4>Higher Secondary (XII)</h4>
+                <p>BD Public School, Patna</p>
+                <small>75.4%</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills section" id="skills">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-tag">My Expertise</p>
+        <h2 class="section-title">Skills & Technologies</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-category" data-aos="zoom-in" data-aos-delay="100">
+          <div class="skill-icon"><i class="fas fa-code"></i></div>
+          <h3>Languages</h3>
+          <div class="skill-tags">
+            <span>JavaScript</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>C/C++</span>
+            <span>Java</span>
+            <span>Python</span>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="zoom-in" data-aos-delay="200">
+          <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+          <h3>Frontend</h3>
+          <div class="skill-tags">
+            <span>React.js</span>
+            <span>Tailwind CSS</span>
+            <span>Bootstrap</span>
+            <span>WordPress</span>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="zoom-in" data-aos-delay="300">
+          <div class="skill-icon"><i class="fas fa-pen-nib"></i></div>
+          <h3>UI/UX Design</h3>
+          <div class="skill-tags">
+            <span>Figma</span>
+            <span>Adobe Illustrator</span>
+            <span>Wireframing</span>
+            <span>Prototyping</span>
+          </div>
+        </div>
+        <div class="skill-category" data-aos="zoom-in" data-aos-delay="400">
+          <div class="skill-icon"><i class="fas fa-tools"></i></div>
+          <h3>Tools</h3>
+          <div class="skill-tags">
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>VS Code</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="experience section" id="experience">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-tag">Career</p>
+        <h2 class="section-title">Work Experience</h2>
+      </div>
+      <div class="exp-timeline">
+        <div class="exp-card" data-aos="fade-up">
+          <div class="exp-header">
+            <div>
+              <h3>Frontend Developer Intern</h3>
+              <p class="exp-company">DailyLiv India <span class="exp-mode">Remote</span></p>
+            </div>
+            <span class="exp-date">Aug 2024 - Feb 2025</span>
+          </div>
+          <ul class="exp-points">
+            <li>Worked on end-to-end development of the Digi Milk mobile application focused on simple & intuitive UI/UX</li>
+            <li>Designed high-fidelity screens & prototypes in Figma, improving design handoff clarity by ~20%</li>
+            <li>Implemented responsive UI components using React.js and Tailwind CSS</li>
+            <li>Improved onboarding flow usability, reducing user confusion and onboarding time by ~15%</li>
+            <li>Enhanced overall UI consistency, contributing to better user engagement</li>
+          </ul>
+          <div class="exp-tech">
+            <span>React.js</span><span>Tailwind CSS</span><span>JavaScript</span><span>HTML</span><span>CSS</span><span>Figma</span>
+          </div>
+        </div>
+        
+        <div class="exp-card" data-aos="fade-up">
+          <div class="exp-header">
+            <div>
+              <h3>UI Developer Intern</h3>
+              <p class="exp-company">Vizon <span class="exp-mode">Remote</span></p>
+            </div>
+            <span class="exp-date">Dec 2023 - Mar 2024</span>
+          </div>
+          <ul class="exp-points">
+            <li>Designed and implemented UI screens for Stack 11, an Indian cricket fantasy application</li>
+            <li>Created wireframes and high-fidelity prototypes, improving usability feedback scores by nearly 20%</li>
+            <li>Improved layout consistency and navigation flow, contributing to a more engaging user experience</li>
+            <li>Coordinated with developers to ensure accurate translation of designs into the application</li>
+          </ul>
+          <div class="exp-tech">
+            <span>Figma</span><span>Adobe Illustrator</span><span>HTML</span><span>CSS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-tag">Portfolio</p>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="project-img">
+            <i class="fas fa-parking project-icon-bg"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-category">Web App</span>
+            <h3>Eparkin - Online Parking System</h3>
+            <p>Designed and developed the frontend interface for a smart parking slot booking system with clean, responsive UI screens to improve user interaction and basic flows like parking slot selection and booking.</p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live</a>
+              <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="project-img">
+            <i class="fas fa-fire project-icon-bg"></i>
+          </div>
+          <div class="project-body">
+            <span class="project-category">IoT System</span>
+            <h3>IoT Smoke/Fire Detection - Train Safety</h3>
+            <p>Designed a train-specific user interface to display real-time smoke and fire alert info for railway compartments, with a layered architecture using multiple IoT modules for reliable data flow.</p>
+            <div class="project-tags">
+              <span>IoT</span><span>UI Design</span><span>Figma</span><span>System Design</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fas fa-file-alt"></i> Details</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="project-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="project-img">
+            <i class="fas fa-cricket project-icon-bg">🏏</i>
+          </div>
+          <div class="project-body">
+            <span class="project-category">UI Design</span>
+            <h3>Stack 11 - Cricket Fantasy App</h3>
+            <p>UI screens designed for an Indian cricket fantasy application during my internship at Vizon. Improved usability feedback scores by nearly 20% with refined wireframes and prototypes.</p>
+            <div class="project-tags">
+              <span>Figma</span><span>Adobe Illustrator</span><span>Prototyping</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="project-link"><i class="fas fa-eye"></i> Case Study</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications Section -->
+  <section class="certifications section" id="certifications">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-tag">Achievements</p>
+        <h2 class="section-title">Certifications</h2>
+      </div>
+      <div class="cert-grid">
+        <div class="cert-card" data-aos="flip-left" data-aos-delay="100">
+          <i class="fab fa-google"></i>
+          <h4>Google UX Design</h4>
+          <p>Professional Certificate</p>
+          <small>Coursera</small>
+        </div>
+        <div class="cert-card" data-aos="flip-left" data-aos-delay="150">
+          <i class="fas fa-university"></i>
+          <h4>Interaction Design</h4>
+          <p>Specialization</p>
+          <small>UC San Diego (Coursera)</small>
+        </div>
+        <div class="cert-card" data-aos="flip-left" data-aos-delay="200">
+          <i class="fas fa-cogs"></i>
+          <h4>Software Engineering</h4>
+          <p>Professional Certificate</p>
+          <small>IBM</small>
+        </div>
+        <div class="cert-card" data-aos="flip-left" data-aos-delay="250">
+          <i class="fab fa-meta"></i>
+          <h4>Meta Front-End Developer</h4>
+          <p>Professional Certificate</p>
+          <small>Coursera</small>
+        </div>
+        <div class="cert-card" data-aos="flip-left" data-aos-delay="300">
+          <i class="fab fa-js"></i>
+          <h4>JavaScript Algorithms</h4>
+          <p>& Data Structures</p>
+          <small>freeCodeCamp</small>
+        </div>
+        <div class="cert-card" data-aos="flip-left" data-aos-delay="350">
+          <i class="fab fa-aws"></i>
+          <h4>AWS Cloud Practitioner</h4>
+          <p>CLF-C02 Certified</p>
+          <small>Amazon Web Services</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leadership Section -->
+  <section class="leadership section" id="leadership">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-tag">Beyond Code</p>
+        <h2 class="section-title">Leadership & Activities</h2>
+      </div>
+      <div class="leadership-grid">
+        <div class="leader-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="leader-icon"><i class="fas fa-briefcase"></i></div>
+          <h3>Career & Counselling Centre</h3>
+          <p class="leader-org">NEHU</p>
+          <p>Managed a mass recruitment drive at NEHU (Aug 2023) handling candidate registration, coordination, and communication.</p>
+        </div>
+        <div class="leader-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="leader-icon"><i class="fas fa-palette"></i></div>
+          <h3>Cipher Club, NEHU</h3>
+          <p class="leader-org">Creative Head</p>
+          <p>Organized and conducted technical quizzes, hackathons, and coding competitions at the university level.</p>
+        </div>
+        <div class="leader-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="leader-icon"><i class="fas fa-users"></i></div>
+          <h3>IEEE Member</h3>
+          <p class="leader-org">Volunteer</p>
+          <p>Volunteered in hosting the IEEE Conference at NEHU in 2023, ensuring smooth planning and execution of events.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header" data-aos="fade-up">
+        <p class="section-tag">Get In Touch</p>
+        <h2 class="section-title">Let's Work Together</h2>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info" data-aos="fade-right">
+          <h3>Let's connect!</h3>
+          <p>I'm always open to discussing new opportunities, creative ideas, or just having a chat about design and development.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email</h4>
+                <a href="mailto:kumarsidd10@gmail.com">kumarsidd10@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Phone</h4>
+                <a href="tel:+918271414275">+91 8271414275</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Location</h4>
+                <p>Vaishali, Bihar, India</p>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
+            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="mailto:kumarsidd10@gmail.com"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+        <form class="contact-form" data-aos="fade-left" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="name" placeholder=" " required>
+            <label for="name">Your Name</label>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder=" " required>
+            <label for="email">Your Email</label>
+          </div>
+          <div class="form-group">
+            <input type="text" id="subject" placeholder=" " required>
+            <label for="subject">Subject</label>
+          </div>
+          <div class="form-group">
+            <textarea id="message" rows="5" placeholder=" " required></textarea>
+            <label for="message">Your Message</label>
+          </div>
+          <button type="submit" class="btn btn-primary">
+            <i class="fas fa-paper-plane"></i> Send Message
+          </button>
+          <p id="formStatus"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Siddharatha Raj. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="backToTop" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="pscript.js"></script>
+</body>
+</html>
